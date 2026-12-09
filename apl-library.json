@@ -1,20 +1,20 @@
 {
-  "name": "causal_falsify",
-  "package": "causal-falsify",
-  "version": "1.0.0",
-  "title": "مكتبة causal_falsify — مكتبة causal_falsify للغة APL للغة APL",
-  "description": "مكتبة causal_falsify للغة APL. كلمات عربية للغة APL تلف حزمة causal_falsify.",
-  "entry": "causal_falsify_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "causal-falsify"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "causal_falsify"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-causal_falsify"
+ "name": "causal_falsify",
+ "package": "causal-falsify",
+ "version": "1.0.0",
+ "title": "مكتبة causal_falsify للغة APL",
+ "description": "مكتبة causal_falsify للغة APL. كلمات عربية للغة APL تلف حزمة causal_falsify.",
+ "entry": "causal_falsify_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "causal-falsify"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "causal_falsify"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-causal_falsify"
 }
